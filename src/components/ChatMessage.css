@@ -1,0 +1,25 @@
+.user-message{
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.robot-message{
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.message-text{
+  max-width: 70%;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  margin: 0 10px;
+}
